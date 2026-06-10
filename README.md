@@ -49,3 +49,23 @@ public/logo-moroth.png
 - الواجهة Responsive وتدعم العربية RTL.
 - نموذج التواصل يحتوي API Route جاهز يرجع رسالة نجاح، ويمكن لاحقاً ربطه بالبريد أو قاعدة بيانات بدون تغيير الواجهة.
 - لا توجد بيانات تجريبية خارج المطلوب.
+
+## صور توثيق المشاريع المضافة
+
+تمت إضافة الصور المرسلة داخل المشروع في المسار:
+
+```text
+public/projects/
+```
+
+الأسماء المستخدمة داخل الكود:
+
+```text
+public/projects/moroth-event-01.jpeg
+public/projects/moroth-event-02.jpeg
+public/projects/moroth-event-03.jpeg
+public/projects/moroth-event-04.jpeg
+public/projects/moroth-event-05.jpeg
+```
+
+تم دمجها في قسم مستقل بعنوان **من ذاكرة موروث الحيّة** بعد قسم مشاريع موروث، حتى تظهر كتوثيق بصري للمشاريع بدون التأثير على فكرة المنصة أو ترتيب الأقسام الأساسية.

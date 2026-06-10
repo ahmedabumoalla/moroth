@@ -50,6 +50,35 @@ const projects = [
   }
 ];
 
+
+const projectMoments = [
+  {
+    src: "/projects/moroth-event-01.jpeg",
+    alt: "حضور إحدى فعاليات موروث الثقافية",
+    title: "لقاءات حكايات الأجداد"
+  },
+  {
+    src: "/projects/moroth-event-02.jpeg",
+    alt: "صورة جماعية من فريق وشركاء موروث",
+    title: "شركاء ومتطوعو موروث"
+  },
+  {
+    src: "/projects/moroth-event-03.jpeg",
+    alt: "متحدث في فعالية موروث",
+    title: "توثيق الرواية الشفهية"
+  },
+  {
+    src: "/projects/moroth-event-04.jpeg",
+    alt: "حضور شبابي في فعالية ثقافية",
+    title: "مجتمع يهتم بالذاكرة"
+  },
+  {
+    src: "/projects/moroth-event-05.jpeg",
+    alt: "عرض تقديمي ضمن مشاركة ثقافية",
+    title: "موروث في المنصات الثقافية"
+  }
+];
+
 const socials = [
   { label: "X", href: "https://x.com/morothksa" },
   { label: "Instagram", href: "https://instagram.com/morothksa" },
@@ -69,6 +98,7 @@ export default function Home() {
           <nav aria-label="روابط المنصة">
             <a href="#story">الحكاية</a>
             <a href="#projects">المشاريع</a>
+            <a href="#moments">التوثيق</a>
             <a href="#contact">تواصل معنا</a>
           </nav>
         </div>
@@ -127,6 +157,26 @@ export default function Home() {
               {project.partner && <p className="partner">{project.partner}</p>}
               <p>{project.description}</p>
             </article>
+          ))}
+        </div>
+      </section>
+
+
+      <section className="moments section" id="moments">
+        <div className="moments-head">
+          <div className="section-heading">
+            <span>توثيق المشاريع</span>
+            <h2>من ذاكرة موروث الحيّة</h2>
+            <p>لقطات من برامجنا ولقاءاتنا الثقافية التي توثق أثر المشاريع الثلاثة وتعرض حضور المجتمع والشباب في حفظ الحكايات والهوية.</p>
+          </div>
+          <a className="ghost-button" href="#contact">شاركنا صورة أو قصة</a>
+        </div>
+        <div className="moments-grid" aria-label="صور من مشاريع موروث">
+          {projectMoments.map((moment, index) => (
+            <figure className={`moment-card moment-${index + 1}`} key={moment.src}>
+              <img src={moment.src} alt={moment.alt} loading="lazy" />
+              <figcaption>{moment.title}</figcaption>
+            </figure>
           ))}
         </div>
       </section>
